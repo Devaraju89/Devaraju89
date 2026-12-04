@@ -348,25 +348,27 @@ Bachelor of Technology – Computer Science and Engineering
 
 <!-- ===================== CONTRIBUTION SNAKE ===================== -->
 
-## <img src="https://img.shields.io/badge/CONTRIBUTION%20ACTIVITY-8B0000?style=for-the-badge"/>
 
 <h3 align="center">Every Contribution Represents Progress!</h3>
 
-<div align="center">
+<p align="center">
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/Devaraju89/Devaraju89/output/github-contribution-grid-snake-dark.svg"
+    />
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/Devaraju89/Devaraju89/output/github-contribution-grid-snake.svg"
+    />
+    <img
+      alt="Red GitHub Contribution Snake"
+      src="https://raw.githubusercontent.com/Devaraju89/Devaraju89/output/github-contribution-grid-snake.svg"
+      width="100%"
+    />
+  </picture>
+</p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/Devaraju89/Devaraju89/output/dist/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)"
-    srcset="https://raw.githubusercontent.com/Devaraju89/Devaraju89/output/dist/github-contribution-grid-snake.svg">
-  <img alt="Red GitHub Contribution Snake"
-    src="https://raw.githubusercontent.com/Devaraju89/Devaraju89/output/dist/github-contribution-grid-snake.svg"
-    width="100%">
-</picture>
-
-</div>
-
----
 
 <!-- ===================== FOOTER ===================== -->
 
