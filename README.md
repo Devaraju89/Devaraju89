@@ -1,456 +1,381 @@
 
+<!-- ===================== ANIMATED HEADER ===================== -->
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090014,40:4C1D95,100:06B6D4&height=250&section=header&text=DEVARAJU&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=FULL%20STACK%20DEVELOPER%20%7C%20AI%2FML%20ENTHUSIAST&descAlignY=60&descSize=17"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:120000,40:8B0000,100:FF2020&height=220&section=header&text=Devaraju&fontSize=65&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20AI%2FML%20Enthusiast&descAlignY=58&descSize=18" width="100%"/>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=23&duration=3000&pause=1000&color=06B6D4&center=true&vCenter=true&width=850&lines=Full+Stack+Developer;AI+%26+Machine+Learning+Enthusiast;LLM+Evaluation+%26+AI+Quality+Analyst;Building+Intelligent+Web+Applications;Turning+Ideas+Into+Real+World+Solutions"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=FF3030&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;AI%2FML+Enthusiast;LLM+Response+Evaluator;Building+Practical+Software+Solutions;Always+Learning+%26+Improving" alt="Typing SVG" />
 
 <br/>
 
-<a href="https://github.com/Devaraju89">
-<img src="https://komarev.com/ghpvc/?username=Devaraju89&label=PROFILE%20VIEWS&color=6C3FC5&style=for-the-badge"/>
-</a>
+<img src="https://komarev.com/ghpvc/?username=Devaraju89&label=PROFILE+VIEWS&color=8B0000&style=for-the-badge" alt="Profile views"/>
 
 <a href="https://github.com/Devaraju89?tab=followers">
-<img src="https://img.shields.io/github/followers/Devaraju89?label=Followers&style=for-the-badge&color=06B6D4"/>
+<img src="https://img.shields.io/github/followers/Devaraju89?label=Followers&style=for-the-badge&color=FF3030"/>
 </a>
-
-<br/><br/>
 
 <a href="https://github.com/Devaraju89">
-<img src="https://img.shields.io/badge/GitHub-Devaraju89-181717?style=for-the-badge&logo=github"/>
-</a>
-<a href="mailto:devarajkuruba18@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/github/stars/Devaraju89?affiliations=OWNER&style=for-the-badge&color=8B0000&label=GitHub%20Stars"/>
 </a>
 
 </div>
 
 ---
 
-<div align="center">
+<!-- ===================== ABOUT ME ===================== -->
 
-# 👨‍💻 ABOUT ME
+## <img src="https://img.shields.io/badge/ABOUT%20ME-8B0000?style=for-the-badge"/> 
 
-### Building Intelligent Solutions Through Code & AI
+<img align="right" alt="Coding" width="280" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
 
-</div>
+- 👋 Hi, I'm **Rangappa Gari Devaraju**.
+- 🎓 B.Tech Computer Science & Engineering student at **Lovely Professional University**.
+- 💻 Interested in **Full Stack Development, AI/ML, and Software Engineering**.
+- 🤖 Experienced in AI response evaluation, annotation, and quality analysis through project-based contributions.
+- 🌱 Currently improving my skills in **Data Structures, Algorithms, MERN Stack, and Machine Learning**.
+- 🔍 Interested in building practical applications and evaluating AI-generated outputs.
+- 🎯 Focused on writing maintainable code and solving real-world problems.
 
-<table>
-<tr>
-<td width="60%" valign="top">
-
-### 🚀 Who Am I?
-
-- 🎓 B.Tech Computer Science Student at Lovely Professional University
-- 💻 Full Stack Developer passionate about building real-world applications
-- 🤖 Interested in Artificial Intelligence and Machine Learning
-- 🧠 Experienced in LLM evaluation, AI response comparison and data annotation
-- ⚙️ Experienced with REST APIs, databases and backend development
-- 📊 Interested in data analysis and machine learning applications
-- 🏆 Solved 150+ DSA problems
-- 🌱 Continuously exploring emerging technologies
-
-### 💡 My Approach
-
-I enjoy combining software engineering, AI and problem-solving to develop practical applications that address real-world challenges.
-
-</td>
-<td width="40%" align="center" valign="middle">
-
-<img src="https://media.tenor.com/2uyENRmiUt0AAAAC/coding.gif" width="100%"/>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/FOCUS-FULL_STACK_DEVELOPMENT-6C3FC5?style=for-the-badge"/>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/INTEREST-AI_&_MACHINE_LEARNING-06B6D4?style=for-the-badge"/>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/MINDSET-CONTINUOUS_LEARNING-6C3FC5?style=for-the-badge"/>
-
-</td>
-</tr>
-</table>
+<br clear="right"/>
 
 ---
 
-<div align="center">
+<!-- ===================== TECH STACK ===================== -->
 
-# 🧰 TECHNICAL SKILLS
+## <img src="https://img.shields.io/badge/TECHNICAL%20SKILLS-8B0000?style=for-the-badge"/>
 
-### Technologies I Work With
+### Programming Languages
 
-</div>
-
-### 💻 Programming Languages
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=python,cpp,java,js,ts,sql&theme=dark"/>
+<p>
+<img src="https://skillicons.dev/icons?i=cpp,java,python,js,ts" />
 </p>
 
-### 🌐 Frontend Development
+### Frontend Development
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind&theme=dark"/>
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind" />
 </p>
 
-### ⚙️ Backend Development
+### Backend Development
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=nodejs,express,php,laravel,fastapi&theme=dark"/>
+<p>
+<img src="https://skillicons.dev/icons?i=nodejs,express,php,laravel,fastapi" />
 </p>
 
-### 🗄️ Databases
+### Databases
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql&theme=dark"/>
+<p>
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres" />
 </p>
 
-### 🤖 AI / Machine Learning / Data Science
+### AI / Machine Learning
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn&theme=dark"/>
+<p>
+<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow" />
 </p>
 
-<p align="center">
-<img src="https://img.shields.io/badge/Generative_AI-8A2BE2?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/LLMs-6C3FC5?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Gemini_API-4285F4?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge"/>
+<p>
+<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
 <img src="https://img.shields.io/badge/XGBoost-EC6B23?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/SHAP-249E91?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/SHAP-6A5ACD?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white"/>
+<img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/>
+<img src="https://img.shields.io/badge/LLM%20Evaluation-8B0000?style=for-the-badge"/>
 </p>
 
-### 📊 Data Analysis & Visualization
+### Data Analysis & Visualization
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=numpy&theme=dark"/>
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas"/>
-<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly"/>
-<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
+<p>
+<img src="https://skillicons.dev/icons?i=pandas,matplotlib" />
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+<img src="https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white"/>
+<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
 <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white"/>
 </p>
 
-### 🛠️ Developer Tools & Platforms
+### Tools & Platforms
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=git,github,vscode,docker,linux,postman&theme=dark"/>
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode,postman" />
 </p>
 
 ---
 
-<div align="center">
+<!-- ===================== FEATURED PROJECTS ===================== -->
 
-# 🚀 FEATURED PROJECTS
+## <img src="https://img.shields.io/badge/FEATURED%20PROJECTS-8B0000?style=for-the-badge"/>
 
-### Turning Real-World Problems Into Digital Solutions
+### 1. OneKart – Organic Marketplace Platform
 
-</div>
+<p>
+<img src="https://img.shields.io/badge/MERN-Stack-8B0000?style=flat-square"/>
+<img src="https://img.shields.io/badge/Full--Stack-Development-FF3030?style=flat-square"/>
+</p>
 
-<table>
-<tr>
-<td width="50%" valign="top">
+A farmer-to-consumer marketplace designed to connect customers directly with organic product sellers.
 
-### 🌱 OneKart – Organic Marketplace
+- Developed responsive interfaces using React.js and Tailwind CSS.
+- Implemented authentication, product, and order management using Node.js and Express.js REST APIs.
+- Integrated MongoDB with Mongoose for user, product, and order data.
+- Used React Context API for application state and session handling.
 
-<img src="https://img.shields.io/badge/MERN_STACK-6C3FC5?style=for-the-badge"/>
+**Tech Stack:** MongoDB, Express.js, React.js, Node.js, Tailwind CSS, REST APIs.
 
-An organic marketplace connecting consumers directly with farmers through a digital shopping platform.
-
-**✨ Key Features**
-
-- Farmer-to-consumer marketplace
-- Product listing and management
-- Authentication and persistent sessions
-- Shopping cart and order operations
-- RESTful API integration
-- MongoDB data management
-
-**🛠 Tech Stack**
-
-`MongoDB` `Express.js` `React.js` `Node.js` `Tailwind CSS`
-
-<div align="center">
-
+<p>
 <a href="https://onekart-devaraju.vercel.app/">
-<img src="https://img.shields.io/badge/LIVE_DEMO-06B6D4?style=for-the-badge&logo=vercel&logoColor=white"/>
+<img src="https://img.shields.io/badge/LIVE%20DEMO-FF3030?style=for-the-badge&logo=vercel&logoColor=white"/>
 </a>
-
 <a href="https://github.com/Devaraju89/OneKart">
-<img src="https://img.shields.io/badge/SOURCE_CODE-181717?style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/badge/GITHUB-111111?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
+</p>
 
-</div>
+---
 
-</td>
-<td width="50%" valign="top">
+### 2. Travel-Mate – Tourism Platform
 
-### ✈️ Travel-Mate – AI Tourism Platform
+<p>
+<img src="https://img.shields.io/badge/Laravel-PHP-FF3030?style=flat-square"/>
+<img src="https://img.shields.io/badge/MVC-Architecture-8B0000?style=flat-square"/>
+</p>
 
-<img src="https://img.shields.io/badge/AI_POWERED_PLATFORM-06B6D4?style=for-the-badge"/>
+A tourism-focused web application developed using the Laravel MVC architecture.
 
-An AI-focused tourism platform developed using the Laravel MVC architecture.
+- Developed the application using Laravel and PHP.
+- Organized application functionality using the MVC architecture.
+- Built and deployed the web application.
 
-**✨ Project Focus**
+**Tech Stack:** PHP, Laravel, MVC.
 
-- AI-powered tourism experience
-- Tourism platform development
-- Laravel MVC architecture
-- Backend application development
-
-**🛠 Tech Stack**
-
-`Laravel` `PHP` `MVC`
-
-<div align="center">
-
+<p>
 <a href="https://travelmate-ai-1.onrender.com/">
-<img src="https://img.shields.io/badge/LIVE_DEMO-06B6D4?style=for-the-badge&logo=vercel"/>
+<img src="https://img.shields.io/badge/LIVE%20DEMO-FF3030?style=for-the-badge&logo=render&logoColor=white"/>
 </a>
-
 <a href="https://github.com/Devaraju89/travelmate-ai">
-<img src="https://img.shields.io/badge/SOURCE_CODE-181717?style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/badge/GITHUB-111111?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
+</p>
 
-</div>
+---
 
-</td>
-</tr>
+### 3. Pet Adoption Platform
 
-<tr>
-<td width="50%" valign="top">
+<p>
+<img src="https://img.shields.io/badge/MERN-Stack-8B0000?style=flat-square"/>
+<img src="https://img.shields.io/badge/Full--Stack-Development-FF3030?style=flat-square"/>
+</p>
 
-### 🐾 Pet Adoption Platform
+A platform designed to simplify pet adoption and support shelter-related activities.
 
-<img src="https://img.shields.io/badge/FULL_STACK_MERN-6C3FC5?style=for-the-badge"/>
+- Implemented pet listing and adoption application workflows.
+- Developed features for medical record tracking and donation management.
+- Added volunteer scheduling and related platform modules.
+- Built REST APIs using Node.js and Express.js with MongoDB data storage.
 
-A full-stack platform that simplifies pet listings and adoption management workflows.
+**Tech Stack:** MongoDB, Express.js, React.js, Node.js, Tailwind CSS.
 
-**✨ Key Features**
-
-- Pet listing and adoption workflows
-- Adoption application processing
-- Medical record management
-- Donation handling
-- Volunteer scheduling
-- Responsive user interface
-
-**🛠 Tech Stack**
-
-`MongoDB` `Express.js` `React.js` `Node.js` `Tailwind CSS`
-
-<div align="center">
-
+<p>
 <a href="https://pet-adoption-platform-zeta.vercel.app/">
-<img src="https://img.shields.io/badge/LIVE_DEMO-06B6D4?style=for-the-badge&logo=vercel"/>
+<img src="https://img.shields.io/badge/LIVE%20DEMO-FF3030?style=for-the-badge&logo=vercel&logoColor=white"/>
 </a>
-
 <a href="https://github.com/Devaraju89/Pet_Adoption_Platform-master">
-<img src="https://img.shields.io/badge/SOURCE_CODE-181717?style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/badge/GITHUB-111111?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
-
-</div>
-
-</td>
-<td width="50%" valign="top">
-
-### 🌾 AI Disease Detection – Smart Agriculture
-
-<img src="https://img.shields.io/badge/COMPUTER_VISION-6C3FC5?style=for-the-badge"/>
-
-An AI-based agricultural disease detection concept designed to identify crop diseases through leaf images and provide contextual recommendations.
-
-**✨ Planned Features**
-
-- Plant leaf disease classification
-- Confidence-based predictions
-- Weather-aware recommendations
-- Agricultural treatment knowledge base
-- Soil information integration
-- Scan history and feedback
-
-**🛠 Proposed Tech Stack**
-
-`React` `Tailwind CSS` `Express.js` `MongoDB` `ONNX Runtime` `Open-Meteo`
-
-<sub>Architecture and implementation status to be updated as development progresses.</sub>
-
-</td>
-</tr>
-</table>
+</p>
 
 ---
 
-<div align="center">
+### 4. AI Disease Detection – Smart Agriculture
 
-# 🧠 AI / ML & DATA PROJECTS
+<p>
+<img src="https://img.shields.io/badge/AI%2FML-Project-8B0000?style=flat-square"/>
+<img src="https://img.shields.io/badge/Status-Concept%20%2F%20Development-FF3030?style=flat-square"/>
+</p>
 
-### Exploring Intelligent Systems and Data-Driven Solutions
+A proposed AI-powered agriculture solution for identifying crop diseases and providing relevant treatment information.
 
-</div>
+- Planned image-based crop disease classification using pretrained CNN architectures.
+- Designed a confidence-based prediction flow to handle uncertain classifications.
+- Proposed integration of weather and soil information for contextual recommendations.
+- Designed a curated treatment knowledge base to provide verified disease management information.
 
-| Project | Technology | Focus |
+**Proposed Tech Stack:** React.js, Tailwind CSS, Node.js, Python, ONNX Runtime, MongoDB, Weather APIs.
+
+---
+
+<!-- ===================== AI / DATA PROJECTS ===================== -->
+
+## <img src="https://img.shields.io/badge/AI%20%26%20DATA%20PROJECTS-8B0000?style=for-the-badge"/>
+
+| Project | Description | Technologies |
 |---|---|---|
-| ResearchBench | Python, Pandas | LLM response evaluation and benchmarking |
-| ProofGraph | Next.js, TypeScript, Gemini API, Zod | Evidence-based AI skill analysis |
-| SecureNet | Python, XGBoost, SHAP, MLflow | Network intrusion detection |
-| HarvestIQ | Python, Scikit-learn, Streamlit, Plotly | Crop yield estimation |
-| Email Assistant | Next.js, Gmail API, OAuth 2.0 | LLM-powered email assistance |
-| KSPDB | React, Node.js, PostgreSQL | Power outage localization |
+| **ResearchBench** | Evaluated 80 AI-generated responses across 40 multidisciplinary questions using structured rubrics and source-verified reference answers. | Python, Pandas |
+| **ProofGraph** | Developed an AI skill analysis application using GitHub metadata, schema validation, confidence scoring, and rule-based signals. | Next.js, TypeScript, Gemini API, Zod |
+| **SecureNet** | Built a network intrusion detection pipeline to classify malicious and legitimate traffic with explainability and experiment tracking. | Python, XGBoost, SHAP, MLflow |
+| **HarvestIQ** | Developed a crop yield estimation dashboard using historical agricultural, weather, and soil data with regression evaluation. | Python, Scikit-learn, Streamlit, Plotly |
+| **Email Assistant** | Developed an LLM-powered email assistant with email retrieval, summaries, draft replies, and thread grouping. | Next.js, Gmail API, LLM APIs, OAuth 2.0 |
+| **KSPDB** | Developed a power outage localization application using graph-based analysis, incident tickets, and data validation. | React, Node.js, PostgreSQL |
 
 ---
 
-<div align="center">
+<!-- ===================== AI EXPERIENCE ===================== -->
 
-# 💼 AI & DATA EXPERIENCE
+## <img src="https://img.shields.io/badge/AI%20%26%20ANNOTATION%20EXPERIENCE-8B0000?style=for-the-badge"/>
 
-</div>
+### Handshake – AI Response Comparison and Review Contributor
+**Project: Telugu Annotation**
 
-### AI Response Comparison & Review – Handshake
+- Evaluated and compared AI-generated Telugu responses.
+- Applied structured rubrics to assess response quality and rank outputs.
+- Identified factual errors, hallucinations, and reasoning gaps.
+- Provided evidence-based feedback and reviewed comparison rationales.
 
-- Evaluated AI-generated Telugu responses for factual accuracy, relevance, completeness and instruction following.
-- Performed pairwise response comparisons and preference ranking.
-- Identified hallucinations, unsupported claims and reasoning gaps.
-- Created evidence-based evaluation feedback.
+### Handshake – AI Contributor
+**Project: Dynamo – Software Development AI Projects**
 
-### AI Video Data Annotation – Alignerr
+- Contributed to AI-focused software development tasks.
+- Reviewed technical outputs for correctness, relevance, completeness, and consistency.
+- Provided structured feedback to improve output quality.
 
-- Performed video data annotation and visual content labeling.
-- Reviewed annotated content for accuracy and consistency.
-- Followed project-specific annotation and content moderation guidelines.
+### Alignerr – Video Data Annotator
 
-### AI Data Annotation – Deccan Experts
+- Performed visual content labeling and annotation.
+- Reviewed video data for annotation accuracy and consistency.
+- Followed project guidelines and quality requirements.
 
-- Completed structured AI annotation tasks.
-- Validated annotation accuracy and data integrity.
-- Identified uncertain and inconsistent annotations.
+### Deccan Experts – AI Annotator
+**Project: Heimdall**
+
+- Performed structured AI data annotation tasks.
+- Focused on data accuracy, consistency, and integrity.
+- Reviewed annotated data against project guidelines.
 
 ---
 
+<!-- ===================== GITHUB STATS ===================== -->
+
+## <img src="https://img.shields.io/badge/GITHUB%20STATISTICS-8B0000?style=for-the-badge"/>
+
 <div align="center">
 
-# 📊 GITHUB STATISTICS
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Devaraju89&show_icons=true&hide_border=true&bg_color=0D0000&title_color=FF3030&icon_color=FF3030&text_color=FFFFFF&ring_color=FF3030&include_all_commits=true"/>
 
-### My Coding Activity & Contributions
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Devaraju89&layout=compact&hide_border=true&bg_color=0D0000&title_color=FF3030&text_color=FFFFFF"/>
 
 <br/>
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Devaraju89&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true"/>
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Devaraju89&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"/>
-
-<br/><br/>
-
-<img src="https://streak-stats.demolab.com?user=Devaraju89&theme=tokyonight&hide_border=true" width="75%"/>
-
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Devaraju89&theme=tokyo-night&hide_border=true&area=true" width="100%"/>
+<img width="70%" src="https://streak-stats.demolab.com?user=Devaraju89&theme=dark&hide_border=true&background=0D0000&ring=FF3030&fire=FF2020&currStreakLabel=FF3030&sideLabels=FFFFFF&dates=AAAAAA"/>
 
 </div>
 
 ---
 
+<!-- ===================== CODING PROFILE ===================== -->
+
+## <img src="https://img.shields.io/badge/PROBLEM%20SOLVING-8B0000?style=for-the-badge"/>
+
 <div align="center">
 
-# 🧩 DSA & PROBLEM SOLVING
-
-<img src="https://img.shields.io/badge/150%2B-DSA_PROBLEMS_SOLVED-6C3FC5?style=for-the-badge&logo=leetcode&logoColor=white"/>
-
-<br/><br/>
-
 <a href="https://leetcode.com/u/devarajkuruba18/">
-<img src="https://leetcard.jacoblin.cool/devarajkuruba18?theme=dark&font=Baloo&ext=heatmap" width="90%"/>
+<img src="https://leetcard.jacoblin.cool/devarajkuruba18?theme=dark&font=Fira%20Code&ext=heatmap" width="65%" alt="LeetCode Stats"/>
 </a>
 
-<br/>
+### 150+ DSA Problems Solved
 
-<a href="https://leetcode.com/u/devarajkuruba18/">
-<img src="https://img.shields.io/badge/VIEW_LEETCODE_PROFILE-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
-</a>
+Practicing arrays, strings, linked lists, stacks, queues, trees, and problem-solving fundamentals.
 
 </div>
 
 ---
 
-<div align="center">
+<!-- ===================== EDUCATION ===================== -->
 
-# 🎓 EDUCATION & CERTIFICATIONS
+## <img src="https://img.shields.io/badge/EDUCATION-8B0000?style=for-the-badge"/>
 
-### 🎓 Lovely Professional University
+**Lovely Professional University**
 
-**Bachelor of Technology – Computer Science and Engineering**
+Bachelor of Technology – Computer Science and Engineering
 
-Phagwara, Punjab, India | August 2023 – Present
+- **Duration:** August 2023 – Present
+- **CGPA:** 7.33 / 10
+- **Location:** Phagwara, Punjab, India
 
-**CGPA: 7.33 / 10**
+---
 
-### 📜 Certifications
+<!-- ===================== CERTIFICATIONS ===================== -->
+
+## <img src="https://img.shields.io/badge/CERTIFICATIONS-8B0000?style=for-the-badge"/>
 
 - Foundations of Machine Learning – Coursera
 - Generative AI with Large Language Models – DeepLearning.AI / Coursera
 - Machine Learning Made Easy – Lovely Professional University
 - Build Generative AI Apps with No-Code Tools – Infosys Springboard
 - NPTEL Cloud Computing – IIT Kharagpur
-- Google Bits and Bytes of Computer Networking
-- Oracle Cloud Infrastructure AI Foundations Associate
+- Google – Bits and Bytes of Computer Networking
+- Oracle Cloud Infrastructure 2025 AI Foundations Associate
 - MongoDB Developer Certification
-- React.js Certification
-- Responsive Web Design – freeCodeCamp
-
-</div>
+- React JS Certification
+- freeCodeCamp – Responsive Web Design
 
 ---
 
-<div align="center">
+<!-- ===================== CONNECT ===================== -->
 
-# 🐍 CONTRIBUTION SNAKE
-
-### Every Contribution Represents Progress!
-
-<img src="https://raw.githubusercontent.com/Devaraju89/Devaraju89/output/dist/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" width="100%"/>
-
-</div>
-
----
+## <img src="https://img.shields.io/badge/CONNECT%20WITH%20ME-8B0000?style=for-the-badge"/>
 
 <div align="center">
 
-# 🤝 CONNECT WITH ME
-
-### Let's Connect, Collaborate & Build Something Amazing
-
-<br/>
-
-<a href="https://github.com/Devaraju89">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<a href="mailto:devarajkuruba18@gmail.com">
+<img src="https://img.shields.io/badge/Email-8B0000?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
 <a href="https://www.linkedin.com/in/devaraju18/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/LinkedIn-111111?style=for-the-badge&logo=linkedin&logoColor=FF3030"/>
 </a>
 
-<a href="mailto:devarajkuruba18@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+<a href="https://github.com/Devaraju89">
+<img src="https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=FF3030"/>
 </a>
 
 <a href="https://leetcode.com/u/devarajkuruba18/">
-<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+<img src="https://img.shields.io/badge/LeetCode-111111?style=for-the-badge&logo=leetcode&logoColor=FF3030"/>
 </a>
 
-<br/><br/>
+</div>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=06B6D4&center=true&vCenter=true&width=700&lines=Thanks+for+visiting+my+GitHub+profile!;Code+%7C+Learn+%7C+Build+%7C+Innovate;Let's+build+something+meaningful!"/>
+---
 
-<br/><br/>
+<!-- ===================== CONTRIBUTION SNAKE ===================== -->
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090014,50:4C1D95,100:06B6D4&height=130&section=footer"/>
+## <img src="https://img.shields.io/badge/CONTRIBUTION%20ACTIVITY-8B0000?style=for-the-badge"/>
+
+<h3 align="center">Every Contribution Represents Progress!</h3>
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/Devaraju89/Devaraju89/output/dist/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)"
+    srcset="https://raw.githubusercontent.com/Devaraju89/Devaraju89/output/dist/github-contribution-grid-snake.svg">
+  <img alt="Red GitHub Contribution Snake"
+    src="https://raw.githubusercontent.com/Devaraju89/Devaraju89/output/dist/github-contribution-grid-snake.svg"
+    width="100%">
+</picture>
+
+</div>
+
+---
+
+<!-- ===================== FOOTER ===================== -->
+
+<div align="center">
+
+<h3>Thanks for visiting my profile!</h3>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=FF3030&center=true&vCenter=true&width=600&lines=Building+%7C+Learning+%7C+Improving;Turning+Ideas+Into+Working+Solutions;One+Commit+At+A+Time" alt="Footer Typing SVG"/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:120000,40:8B0000,100:FF2020&height=120&section=footer" width="100%"/>
 
 </div>
